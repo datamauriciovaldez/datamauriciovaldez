@@ -17,7 +17,7 @@
 
 <a href="https://www.linkedin.com/in/mauricio-valdezf"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>&nbsp;&nbsp;
 <a href="mailto:mauriciovaldezfuste@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=D14836" alt="Email"></a>&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/Open%20to%20internships-0d1117?style=for-the-badge&logo=databricks&logoColor=2DD4BF" alt="Open to Data and BI internships">
+<img src="https://img.shields.io/badge/Open%20to%20internships-0d1117?style=for-the-badge&logo=databricks&logoColor=2DD4BF" alt="Open to Data and AI internships">
 
 </div>
 
@@ -29,13 +29,15 @@ Hi, I'm **Mauricio**, a 3rd-year **Business Intelligence & Data Analytics** stud
 I turn raw data into decisions: clean pipelines underneath, clear visuals on top.
 
 - 🎓 **BI & Data Analytics @ La Salle URL**, graduating June 2028.
-- 🏗️ Building **medallion pipelines** (bronze → silver → gold) with **SQL, DuckDB and Databricks**.
-- 📊 Analysis and ML with **pandas, scikit-learn and ARIMA**; dashboards in **Power BI**; plots with **ggplot2 and seaborn**.
+- 🏗️ Building **medallion pipelines** (bronze → silver → gold) with **SQL and Databricks**.
+- 📊 Analysis and ML with **pandas and scikit-learn**, plus time-series forecasting (ETS); dashboards in **Power BI**; plots with **ggplot2 and seaborn**.
 - 🧠 Building **neural networks from scratch in NumPy** (backpropagation, Leaky ReLU, mini-batches) and deciding under uncertainty with **Monte Carlo simulation**.
 - 🤖 Experimenting with **local LLM pipelines**: vision → text → speech, fully offline.
+- ✨ Exploring **GenAI and AI-assisted coding**.
+- 🤝 Volunteer at **Fundación migranodearena**: data quality, donation-trend analysis and a digital-skills course for adults.
 - 📜 **IBM Data Analyst** · **Google Data Analytics Specialization**.
 - 🌍 Spanish (native) · English (C2) · Catalan (C1).
-- 💬 Looking for **Data Analytics / BI internships**. Talk to me about pipelines or dashboards and you'll have my full attention.
+- 💬 Looking for **Data / AI internships**. Talk to me about pipelines or dashboards and you'll have my full attention.
 
 <br>
 
@@ -43,18 +45,16 @@ I turn raw data into decisions: clean pipelines underneath, clear visuals on top
 
 ## my stack
 
-<img src="https://skillicons.dev/icons?i=py,r,postgres,sklearn,git,github&perline=6" alt="Python, R, PostgreSQL, scikit-learn, Git, GitHub">
+<img src="https://skillicons.dev/icons?i=py,r,sklearn,github&perline=4" alt="Python, R, scikit-learn, GitHub">
 
 <br><br>
 
 <code><img title="pandas" alt="pandas" height="26" src="https://cdn.simpleicons.org/pandas/2DD4BF"></code>&nbsp;
 <code><img title="Jupyter" alt="Jupyter" height="26" src="https://cdn.simpleicons.org/jupyter/F37626"></code>&nbsp;
-<code><img title="DuckDB" alt="DuckDB" height="26" src="https://cdn.simpleicons.org/duckdb/FFC107"></code>&nbsp;
 <code><img title="Databricks" alt="Databricks" height="26" src="https://cdn.simpleicons.org/databricks/FF3621"></code>&nbsp;
 <code><img title="n8n" alt="n8n" height="26" src="https://cdn.simpleicons.org/n8n/EA4B71"></code>&nbsp;
 <code><img title="polars" alt="polars" height="26" src="https://cdn.simpleicons.org/polars/2DD4BF"></code>&nbsp;
-<code><img title="NumPy" alt="NumPy" height="26" src="https://cdn.simpleicons.org/numpy/4DABCF"></code>&nbsp;
-<code><img title="PyTorch" alt="PyTorch" height="26" src="https://cdn.simpleicons.org/pytorch/EE4C2C"></code>
+<code><img title="NumPy" alt="NumPy" height="26" src="https://cdn.simpleicons.org/numpy/4DABCF"></code>
 
 ### core skills
 
@@ -63,8 +63,7 @@ I turn raw data into decisions: clean pipelines underneath, clear visuals on top
 ![Monte Carlo Simulation](https://img.shields.io/badge/Monte%20Carlo%20Simulation-0d1117?style=for-the-badge)
 ![Time-Series Forecasting](https://img.shields.io/badge/Time--Series%20Forecasting-0d1117?style=for-the-badge)
 ![ETL & Data Pipelines](https://img.shields.io/badge/ETL%20%26%20Data%20Pipelines-0d1117?style=for-the-badge)
-![SQL & Databases](https://img.shields.io/badge/SQL%20%26%20Databases-0d1117?style=for-the-badge&logo=postgresql&logoColor=2DD4BF)
-![Big Data (Spark)](https://img.shields.io/badge/Big%20Data%20(Spark)-0d1117?style=for-the-badge&logo=apachespark&logoColor=2DD4BF)
+![SQL & Databases](https://img.shields.io/badge/SQL%20%26%20Databases-0d1117?style=for-the-badge)
 ![Data Visualization (Power BI)](https://img.shields.io/badge/Data%20Visualization%20(Power%20BI)-0d1117?style=for-the-badge)
 ![Digital Analytics](https://img.shields.io/badge/Digital%20Analytics-0d1117?style=for-the-badge)
 ![Market Research](https://img.shields.io/badge/Market%20Research-0d1117?style=for-the-badge)
