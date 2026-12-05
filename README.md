@@ -81,8 +81,6 @@ I turn raw data into decisions: clean pipelines underneath, clear visuals on top
 | 🌳 **[Air Quality and Urban Trees in Barcelona](https://github.com/datamauriciovaldez/air-quality-and-urban-trees-in-barcelona-a-spatial-data-analysis-in-r)** | Spatial data analysis in R with open data: 8 air-quality stations and 181,182 trees mapped across Barcelona, plus monthly pollutant trends (NO₂ halves from winter to summer while ozone doubles). With Javier Gonzalo. `R` `tidyverse` `sf` |
 | 📈 **sales-performance-eda** | 9,994 retail order lines: Technology earns ~9× the profit per line of Furniture. `pandas` `seaborn` |
 | 🧠 **[Neural Networks, Monte Carlo & Image Recognition](https://github.com/datamauriciovaldez/neural-networks-monte-carlo-simulation-and-image-recognition-a-decision-analysis-approach)** | A decision-analysis project in three parts: a 100,000-run Monte Carlo simulation to choose a customer-support strategy, then neural networks coded from scratch in NumPy, first for Titanic survival (78.3% vs 72.4% for a linear baseline) and then for handwritten digits (97.6% test accuracy on MNIST). With Javier Gonzalo. `Python` `NumPy` `Monte Carlo` |
-| 🏗️ **barcelona-data-pipeline** · *coming soon* | Medallion pipeline over Barcelona municipal open data. `SQL` `Databricks` |
-| 🚀 **venture-capital-ml** · *coming soon* | Predicting startup success to support VC investment decisions. `Python` `scikit-learn` |
 
 <div align="center">
 
